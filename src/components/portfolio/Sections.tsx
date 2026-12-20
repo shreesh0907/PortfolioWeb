@@ -26,9 +26,9 @@ export function About() {
             performance.
           </p>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-            Right now I&apos;m going deeper on DSA and mastering Full Stack Development before I move
-            to applied AI using Python for analytics and modelling inside real product workflows,
-            while keeping a daily algorithms habit so the fundamentals never rust.
+            Right now I&apos;m going deeper on DSA and mastering Full Stack Development before I
+            move to applied AI using Python for analytics and modelling inside real product
+            workflows, while keeping a daily algorithms habit so the fundamentals never rust.
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
             {[
@@ -93,11 +93,7 @@ export function Skills() {
 
 export function Journey() {
   return (
-    <Section
-      id="journey"
-      eyebrow="Learning Journey"
-      title="How I got here — and where I'm going"
-    >
+    <Section id="journey" eyebrow="Learning Journey" title="How I got here — and where I'm going">
       <ol className="relative space-y-6 border-l border-border pl-6 sm:pl-8">
         {journey.map((step, i) => (
           <Reveal key={step.title} delay={i * 0.06}>
