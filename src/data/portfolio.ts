@@ -51,26 +51,29 @@ export const journey = [
 
 export const projects = [
   {
-    name: "FinSight AI - Student Financial Decision Simulator",
+    name: "LokVirasat — Digital Heritage Platform",
     featured: true,
     summary:
-      "An AI-powered financial decision platform helping students and young professionals understand spending impact, savings goals and financial health.",
+      "A community-focused heritage platform for discovering mapped sites, documenting local heritage, submitting condition reports, and exploring AI-assisted cultural information.",
     highlights: [
-      "React frontend with Tailwind CSS",
-      "Node.js API gateway with authentication",
-      "Python FastAPI machine learning service using XGBoost and Scikit-Learn",
+      "Map-based heritage-site discovery and geospatial data",
+      "Next.js frontend with a Python FastAPI backend",
+      "PostgreSQL/PostGIS data services and community documentation workflows",
+      "Image uploads and AI-assisted heritage chat (external services require configuration)",
     ],
     stack: [
+      "Next.js",
       "React",
-      "Vite",
+      "TypeScript",
       "Tailwind CSS",
-      "Node.js",
-      "Express.js",
       "Python",
       "FastAPI",
-      "Supabase",
+      "PostgreSQL",
+      "PostGIS",
+      "Leaflet",
+      "Cloudinary",
     ],
-    repo: "https://github.com/shreesh0907/FinSightWeb",
+    repo: "https://github.com/shreesh0907/Lok-Virasat",
     demo: "#",
   },
   {
