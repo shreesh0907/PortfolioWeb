@@ -71,8 +71,8 @@ export function Projects() {
                 ))}
               </ul>
               <p className="mt-6 text-xs leading-relaxed text-muted-foreground">
-                React client, Express REST API, Supabase-backed authentication and data, and a
-                Python service that provides machine-learning predictions.
+                A Next.js frontend, FastAPI backend, and PostgreSQL/PostGIS data layer power mapped
+                heritage discovery, documentation, and community reporting.
               </p>
             </div>
           </div>
