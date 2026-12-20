@@ -26,8 +26,8 @@ export function About() {
             performance.
           </p>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-            Right now I&apos;m going deeper on DSA and mastering Full Stack Development before i move 
-            to applied AI using Python for analytics and modelling inside real product workflows 
+            Right now I&apos;m going deeper on DSA and mastering Full Stack Development before I move
+            to applied AI using Python for analytics and modelling inside real product workflows,
             while keeping a daily algorithms habit so the fundamentals never rust.
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
