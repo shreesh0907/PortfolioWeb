@@ -1,6 +1,14 @@
+<div align="center">
+
 # Personal Portfolio
 
-A personal developer portfolio built with React, TypeScript, TanStack Start and Tailwind CSS. It presents selected projects, technical skills, learning journey, education and contact links in a responsive single-page experience.
+**A home for selected work, skills, and the developer journey.**
+
+<img src="https://img.shields.io/badge/React-111827?style=flat-square&labelColor=1f2937" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&labelColor=1f2937" alt="TypeScript"/> <img src="https://img.shields.io/badge/TanStack_Start-111827?style=flat-square&labelColor=1f2937" alt="TanStack Start"/> <img src="https://img.shields.io/badge/Tailwind_CSS-111827?style=flat-square&labelColor=1f2937" alt="Tailwind CSS"/>
+
+</div>
+
+---
 
 ## Built with
 
@@ -65,3 +73,4 @@ Update `src/data/portfolio.ts` to edit profile information, skills, journey entr
 ---
 
 Designed and built by Shreesh Pandey.
+
