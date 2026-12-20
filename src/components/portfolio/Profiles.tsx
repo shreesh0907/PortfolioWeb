@@ -31,22 +31,12 @@ export function Profiles() {
     let active = true;
     const load = async () => {
       try {
-        const headers = {
-  Authorization: `Bearer ${import.meta.env.VITE_GITHUB_TOKEN}`,
-  Accept: "application/vnd.github+json",
-};
-
-const [u, r] = await Promise.all([
-  fetch(`https://api.github.com/users/${profile.github}`, {
-    headers,
-  }),
-  fetch(
-    `https://api.github.com/users/${profile.github}/repos?sort=updated&per_page=4`,
-    {
-      headers,
-    }
-  ),
-]);
+        // This is a public profile, so use unauthenticated API requests.
+        // Never expose a GitHub token through a VITE_ client-side variable.
+        const [u, r] = await Promise.all([
+          fetch(`https://api.github.com/users/${profile.github}`),
+          fetch(`https://api.github.com/users/${profile.github}/repos?sort=updated&per_page=4`),
+        ]);
         if (!u.ok || !r.ok) throw new Error("github");
         const uj = (await u.json()) as GhUser;
         const rj = (await r.json()) as GhRepo[];
@@ -64,9 +54,21 @@ const [u, r] = await Promise.all([
   }, []);
 
   const stats = [
-    { icon: Code2, label: "Public repos", value: user ? String(user.public_repos) : "—" },
-    { icon: Users, label: "Followers", value: user ? String(user.followers) : "—" },
-    { icon: Star, label: "Following", value: user ? String(user.following) : "—" },
+    {
+      icon: Code2,
+      label: "Public repos",
+      value: user ? String(user.public_repos) : "—",
+    },
+    {
+      icon: Users,
+      label: "Followers",
+      value: user ? String(user.followers) : "—",
+    },
+    {
+      icon: Star,
+      label: "Following",
+      value: user ? String(user.following) : "—",
+    },
   ];
 
   return (

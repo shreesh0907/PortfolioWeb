@@ -5,6 +5,7 @@ import { projects } from "@/data/portfolio";
 export function Projects() {
   const featured = projects.find((p) => p.featured)!;
   const rest = projects.filter((p) => !p.featured);
+  const hasLiveDemo = Boolean(featured.demo && featured.demo !== "#");
 
   return (
     <Section
@@ -41,12 +42,16 @@ export function Projects() {
                 >
                   <Github className="size-4" /> Source code
                 </a>
-                <a
-                  href={featured.demo}
-                  className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-2.5 text-sm font-semibold transition-colors hover:bg-secondary"
-                >
-                  Live demo <ArrowUpRight className="size-4" />
-                </a>
+                {hasLiveDemo && (
+                  <a
+                    href={featured.demo}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-2.5 text-sm font-semibold transition-colors hover:bg-secondary"
+                  >
+                    Live demo <ArrowUpRight className="size-4" />
+                  </a>
+                )}
               </div>
             </div>
 
@@ -66,8 +71,8 @@ export function Projects() {
                 ))}
               </ul>
               <p className="mt-6 text-xs leading-relaxed text-muted-foreground">
-                React client, Express REST API, MongoDB persistence, and a Python service that
-                computes the financial health score.
+                A Next.js frontend, FastAPI backend, and PostgreSQL/PostGIS data layer power mapped
+                heritage discovery, documentation, and community reporting.
               </p>
             </div>
           </div>
