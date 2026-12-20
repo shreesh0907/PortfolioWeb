@@ -35,9 +35,7 @@ export function Profiles() {
         // Never expose a GitHub token through a VITE_ client-side variable.
         const [u, r] = await Promise.all([
           fetch(`https://api.github.com/users/${profile.github}`),
-          fetch(
-            `https://api.github.com/users/${profile.github}/repos?sort=updated&per_page=4`,
-          ),
+          fetch(`https://api.github.com/users/${profile.github}/repos?sort=updated&per_page=4`),
         ]);
         if (!u.ok || !r.ok) throw new Error("github");
         const uj = (await u.json()) as GhUser;
