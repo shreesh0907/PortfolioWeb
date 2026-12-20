@@ -68,7 +68,7 @@ export const projects = [
       "Express.js",
       "Python",
       "FastAPI",
-      "MongoDB/Supabase",
+      "Supabase",
     ],
     repo: "https://github.com/shreesh0907/FinSightWeb",
     demo: "#",
@@ -102,8 +102,7 @@ export const projects = [
   },
   {
     name: "To-Do Application",
-    summary:
-      "A full-stack task management application with CRUD operations, search and MongoDB synchronization.",
+    summary: "A full-stack task management application with CRUD operations and MongoDB synchronization.",
     highlights: [],
     stack: ["React", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
     repo: "https://github.com/shreesh0907/To-Do-Application",
